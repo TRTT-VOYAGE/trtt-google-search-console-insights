@@ -1,4 +1,4 @@
-# trtt-google-search-console-insights
+# TRTT Google Search Console Insights
 
 **TRTT Voyage · Original Project Workspace**
 
