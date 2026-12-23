@@ -1,4 +1,4 @@
-# trtt-google-search-console-insights
+# TRTT Google Search Console Insights
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
